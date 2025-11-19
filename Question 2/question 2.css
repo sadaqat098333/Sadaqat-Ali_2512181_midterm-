@@ -1,0 +1,51 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+
+}
+header{
+    background-color: aqua;
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.5s ease-in-out;
+
+
+}
+h2{
+    color: antiquewhite;
+    font-size: 20px;
+
+}
+.nav-items{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    gap: 20px;
+
+}
+.nav-links{
+    font-size: 15px;
+    color: beige;
+
+}
+#toggle{
+    display: none;
+
+}
+.open{
+    color: bisque;
+    font-weight: 600;
+    display: flex;
+    cursor: all-scroll;
+}
+.close{
+  color: bisque;
+    font-weight: 600;
+    display: flex;
+    cursor: all-scroll;
+}
